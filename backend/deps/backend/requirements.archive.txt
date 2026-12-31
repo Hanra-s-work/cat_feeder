@@ -23,7 +23,7 @@
 # 
 
 # 7z
-py7zr==1.1.0
+py7zr==1.1.5
 
 # Multiple archive formats
 patool==4.0.3
